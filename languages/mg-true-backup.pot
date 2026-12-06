@@ -1,0 +1,1926 @@
+# Copyright (C) 2026 MG
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MG True Backup – Backup, Restore, Migration & Staging 1.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mg-true-backup\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-17T12:02:33+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mg-true-backup\n"
+
+#. Plugin Name of the plugin
+#: all-single-backup-plugin.php
+msgid "MG True Backup – Backup, Restore, Migration & Staging"
+msgstr ""
+
+#. Description of the plugin
+#: all-single-backup-plugin.php
+msgid "Backup, restore, migrate and create one-click staging sites — no hosting panel, FTP or phpMyAdmin access required."
+msgstr ""
+
+#. Author of the plugin
+#: all-single-backup-plugin.php
+msgid "MG"
+msgstr ""
+
+#. Author URI of the plugin
+#: all-single-backup-plugin.php
+msgid "https://mahekgiri.com/"
+msgstr ""
+
+#: admin/views/backups.php:18
+msgid "Create a backup"
+msgstr ""
+
+#: admin/views/backups.php:19
+msgid "Everything is packed into a single file you can download, restore or move to another site."
+msgstr ""
+
+#: admin/views/backups.php:21
+msgid "Analyze site"
+msgstr ""
+
+#: admin/views/backups.php:26
+msgid "Full site"
+msgstr ""
+
+#: admin/views/backups.php:27
+msgid "Database only"
+msgstr ""
+
+#: admin/views/backups.php:28
+msgid "Files only"
+msgstr ""
+
+#: admin/views/backups.php:29
+msgid "Media only"
+msgstr ""
+
+#: admin/views/backups.php:44
+msgid "Label (optional)"
+msgstr ""
+
+#: admin/views/backups.php:45
+msgid "e.g. Before WooCommerce update"
+msgstr ""
+
+#: admin/views/backups.php:49
+msgid "Advanced options"
+msgstr ""
+
+#: admin/views/backups.php:57
+msgid "Encrypt with password (optional)"
+msgstr ""
+
+#: admin/views/backups.php:58
+msgid "Leave empty to use the password from Settings"
+msgstr ""
+
+#: admin/views/backups.php:58
+#: admin/views/settings.php:123
+msgid "No encryption"
+msgstr ""
+
+#: admin/views/backups.php:59
+msgid "AES-256. You will need this password to restore — it cannot be recovered."
+msgstr ""
+
+#. translators: %d: Number.
+#: admin/views/backups.php:62
+#, php-format
+msgid "%d database table is excluded in Settings."
+msgid_plural "%d database tables are excluded in Settings."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/backups.php:72
+#: admin/views/partials/backup-table.php:99
+msgid "Send to remote storage"
+msgstr ""
+
+#: admin/views/backups.php:87
+msgid "Create backup now"
+msgstr ""
+
+#: admin/views/backups.php:95
+msgid "Import / Restore from file"
+msgstr ""
+
+#: admin/views/backups.php:96
+msgid "Moving a site? Create a backup on the old site, then upload it here. Links and paths are updated automatically."
+msgstr ""
+
+#: admin/views/backups.php:102
+msgid "Drop your .asb backup here"
+msgstr ""
+
+#: admin/views/backups.php:103
+msgid "or click to browse — large files are uploaded in small chunks, no size limit"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/backups.php:111
+#, php-format
+msgid "Tip: you can also copy .asb files by FTP into %s — they appear in the list automatically."
+msgstr ""
+
+#: admin/views/backups.php:116
+msgid "Restoring onto a fresh site?"
+msgstr ""
+
+#: admin/views/backups.php:116
+msgid "Browse backups in your remote storage →"
+msgstr ""
+
+#: admin/views/backups.php:125
+msgid "Your backups"
+msgstr ""
+
+#. translators: 1: number of backups, 2: total size
+#: admin/views/backups.php:131
+#, php-format
+msgid "%1$d backups · %2$s total"
+msgstr ""
+
+#: admin/views/dashboard.php:22
+msgid "Last backup"
+msgstr ""
+
+#: admin/views/dashboard.php:23
+#: admin/views/settings.php:139
+#: admin/views/staging.php:138
+#: includes/class-asb-admin.php:336
+msgid "Never"
+msgstr ""
+
+#: admin/views/dashboard.php:24
+msgid "Create your first backup"
+msgstr ""
+
+#: admin/views/dashboard.php:30
+msgid "Stored backups"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/dashboard.php:32
+#, php-format
+msgid "%s used"
+msgstr ""
+
+#: admin/views/dashboard.php:38
+msgid "Staging sites"
+msgstr ""
+
+#: admin/views/dashboard.php:40
+msgid "Safe copies for testing"
+msgstr ""
+
+#: admin/views/dashboard.php:46
+#: admin/views/settings.php:32
+msgid "Automatic backups"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/dashboard.php:50
+#, php-format
+msgid "Next: %s"
+msgstr ""
+
+#: admin/views/dashboard.php:52
+msgid "Set up a schedule →"
+msgstr ""
+
+#: admin/views/dashboard.php:62
+msgid "Quick actions"
+msgstr ""
+
+#: admin/views/dashboard.php:67
+msgid "Create backup"
+msgstr ""
+
+#: admin/views/dashboard.php:68
+msgid "Full site or just the parts you choose, in one file."
+msgstr ""
+
+#: admin/views/dashboard.php:72
+msgid "Restore or migrate"
+msgstr ""
+
+#: admin/views/dashboard.php:73
+msgid "Upload a backup from any site; URLs are updated for you."
+msgstr ""
+
+#: admin/views/dashboard.php:77
+#: admin/views/staging.php:91
+msgid "Create staging site"
+msgstr ""
+
+#: admin/views/dashboard.php:78
+msgid "A private clone to test updates and changes safely."
+msgstr ""
+
+#: admin/views/dashboard.php:85
+msgid "System health"
+msgstr ""
+
+#: admin/views/dashboard.php:101
+msgid "Recent backups"
+msgstr ""
+
+#: admin/views/dashboard.php:102
+msgid "View all →"
+msgstr ""
+
+#: admin/views/layout.php:13
+#: admin/views/layout.php:20
+#: includes/class-asb-admin.php:70
+#: includes/class-asb-admin.php:71
+msgid "MG True Backup"
+msgstr ""
+
+#: admin/views/layout.php:24
+msgid "You are working on a STAGING copy of your site"
+msgstr ""
+
+#: admin/views/layout.php:26
+msgid "Backups, restores, migrations & staging — all in one place"
+msgstr ""
+
+#: admin/views/layout.php:35
+msgid "Backup now"
+msgstr ""
+
+#: admin/views/layout.php:61
+msgid "Please keep this page open until the task finishes."
+msgstr ""
+
+#: admin/views/layout.php:70
+msgid "Are you sure?"
+msgstr ""
+
+#: admin/views/layout.php:73
+#: admin/views/layout.php:103
+#: admin/views/staging.php:190
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/layout.php:74
+msgid "Yes, continue"
+msgstr ""
+
+#: admin/views/layout.php:83
+msgid "Restore backup"
+msgstr ""
+
+#: admin/views/layout.php:84
+msgid "Choose what to restore. Selected parts of your current site will be overwritten."
+msgstr ""
+
+#: admin/views/layout.php:98
+msgid "This backup is encrypted — enter its password"
+msgstr ""
+
+#: admin/views/layout.php:101
+msgid "Tip: create a fresh backup first so you can undo this restore."
+msgstr ""
+
+#: admin/views/layout.php:104
+msgid "Restore now"
+msgstr ""
+
+#: admin/views/layout.php:112
+msgid "Task log"
+msgstr ""
+
+#: admin/views/layout.php:115
+#: admin/views/storage.php:113
+msgid "Copy"
+msgstr ""
+
+#: admin/views/layout.php:116
+msgid "Close"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:19
+msgid "No backups yet"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:20
+msgid "Your backups will appear here. Create one now — it only takes a minute."
+msgstr ""
+
+#: admin/views/partials/backup-table.php:21
+msgid "Create first backup"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:28
+#: includes/class-asb-job.php:125
+msgid "Backup"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:29
+msgid "Contents"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:30
+msgid "Size"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:31
+msgid "Actions"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:48
+msgid "Encrypted with a password"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:51
+msgid "Locked: never deleted by retention rules"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:51
+msgid "Kept"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:62
+msgid "remote only"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/partials/backup-table.php:65
+#, php-format
+msgid "from %s"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:86
+#: includes/class-asb-job.php:126
+msgid "Restore"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:90
+msgid "Get from cloud"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:94
+msgid "More actions"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:97
+msgid "Download"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:102
+msgid "Unlock (allow auto-delete)"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:102
+msgid "Lock (keep forever)"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:104
+msgid "View log"
+msgstr ""
+
+#: admin/views/partials/backup-table.php:106
+#: admin/views/staging.php:146
+msgid "Delete"
+msgstr ""
+
+#: admin/views/settings.php:15
+msgid "Settings saved."
+msgstr ""
+
+#: admin/views/settings.php:33
+msgid "Backups run in the background using WordPress cron."
+msgstr ""
+
+#: admin/views/settings.php:38
+msgid "Frequency"
+msgstr ""
+
+#: admin/views/settings.php:46
+msgid "Start time"
+msgstr ""
+
+#: admin/views/settings.php:50
+msgid "Day (weekly)"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/settings.php:58
+#, php-format
+msgid "Times use the site timezone (%s)."
+msgstr ""
+
+#: admin/views/settings.php:61
+msgid "Include in scheduled backups"
+msgstr ""
+
+#: admin/views/settings.php:85
+msgid "Back up before updates"
+msgstr ""
+
+#: admin/views/settings.php:86
+msgid "Automatically back up the database, plugins and themes before WordPress, plugin or theme updates (manual and automatic)."
+msgstr ""
+
+#: admin/views/settings.php:94
+msgid "Retention"
+msgstr ""
+
+#: admin/views/settings.php:95
+msgid "Old backups are removed automatically after each new backup. Locked backups are never removed."
+msgstr ""
+
+#: admin/views/settings.php:100
+msgid "Keep newest"
+msgstr ""
+
+#: admin/views/settings.php:102
+msgid "backups (0 = no limit)"
+msgstr ""
+
+#: admin/views/settings.php:105
+msgid "Delete older than"
+msgstr ""
+
+#: admin/views/settings.php:107
+msgid "days (0 = never)"
+msgstr ""
+
+#: admin/views/settings.php:110
+msgid "Max total size"
+msgstr ""
+
+#: admin/views/settings.php:112
+msgid "GB (0 = no limit)"
+msgstr ""
+
+#: admin/views/settings.php:118
+msgid "Encryption & notifications"
+msgstr ""
+
+#: admin/views/settings.php:122
+msgid "Default encryption password"
+msgstr ""
+
+#: admin/views/settings.php:123
+#: admin/views/storage.php:91
+msgid "Saved — leave empty to keep"
+msgstr ""
+
+#: admin/views/settings.php:124
+msgid "Used for scheduled, pre-update and CLI backups. Store it somewhere safe: encrypted backups cannot be restored without it."
+msgstr ""
+
+#: admin/views/settings.php:126
+msgid "Remove saved password (stop encrypting)"
+msgstr ""
+
+#: admin/views/settings.php:131
+msgid "Email reports to"
+msgstr ""
+
+#: admin/views/settings.php:135
+msgid "Send email"
+msgstr ""
+
+#: admin/views/settings.php:137
+msgid "Always"
+msgstr ""
+
+#: admin/views/settings.php:138
+msgid "Only on failure"
+msgstr ""
+
+#: admin/views/settings.php:143
+msgid "Reports cover automatic backups and include the full log as an attachment."
+msgstr ""
+
+#: admin/views/settings.php:151
+msgid "Exclude files & folders"
+msgstr ""
+
+#: admin/views/settings.php:152
+msgid "Skipped in backups and staging copies."
+msgstr ""
+
+#: admin/views/settings.php:156
+msgid "Paths inside wp-content (one per line)"
+msgstr ""
+
+#: admin/views/settings.php:161
+msgid "Caches, upgrade folders and other backup plugins' archives are always excluded automatically."
+msgstr ""
+
+#: admin/views/settings.php:168
+msgid "Exclude database tables"
+msgstr ""
+
+#: admin/views/settings.php:169
+msgid "Tick tables to leave out of backups, e.g. large log or statistics tables."
+msgstr ""
+
+#: admin/views/settings.php:185
+msgid "Save settings"
+msgstr ""
+
+#: admin/views/staging.php:29
+msgid "Happy with your changes? Push them to the live site"
+msgstr ""
+
+#. translators: %s: live site URL
+#: admin/views/staging.php:35
+#, php-format
+msgid "This copies what you changed here (pages, posts, settings, plugins, themes, media) to %s. You choose exactly what to push on the next screen."
+msgstr ""
+
+#: admin/views/staging.php:42
+msgid "Push changes to live"
+msgstr ""
+
+#: admin/views/staging.php:44
+msgid "Opens the live dashboard (log in there if asked). The push runs on the live site."
+msgstr ""
+
+#: admin/views/staging.php:47
+msgid "What happens when you push"
+msgstr ""
+
+#: admin/views/staging.php:49
+msgid "The live site is backed up first, so you can undo the push."
+msgstr ""
+
+#: admin/views/staging.php:50
+msgid "The parts you choose are copied from this staging site to live."
+msgstr ""
+
+#: admin/views/staging.php:51
+msgid "All staging links are changed to the live address."
+msgstr ""
+
+#: admin/views/staging.php:52
+msgid "Live-only settings are kept: site address, search engine setting, permalinks and your logins."
+msgstr ""
+
+#: admin/views/staging.php:60
+msgid "Multisite is not supported"
+msgstr ""
+
+#: admin/views/staging.php:61
+msgid "Staging is available for single WordPress sites only."
+msgstr ""
+
+#: admin/views/staging.php:69
+msgid "Create a staging site"
+msgstr ""
+
+#: admin/views/staging.php:70
+msgid "A private clone of this site where you can test plugins, themes and changes without touching the live site."
+msgstr ""
+
+#: admin/views/staging.php:75
+msgid "Staging name"
+msgstr ""
+
+#: admin/views/staging.php:86
+msgid "Copy media uploads"
+msgstr ""
+
+#: admin/views/staging.php:87
+msgid "Turn off to save disk space; images will then load from the live site."
+msgstr ""
+
+#: admin/views/staging.php:97
+msgid "How it works"
+msgstr ""
+
+#: admin/views/staging.php:99
+msgid "Files are copied into a sub-folder of your site."
+msgstr ""
+
+#: admin/views/staging.php:100
+msgid "The database is cloned into new tables in the same database — no phpMyAdmin or hosting access needed."
+msgstr ""
+
+#: admin/views/staging.php:101
+msgid "All links are rewritten to the staging address."
+msgstr ""
+
+#: admin/views/staging.php:102
+msgid "The copy is hidden from search engines and only logged-in users can see it."
+msgstr ""
+
+#: admin/views/staging.php:107
+msgid "Your server is not Apache (e.g. nginx), so staging sites use plain permalinks (?p=123) to make sure every page loads."
+msgstr ""
+
+#: admin/views/staging.php:115
+msgid "Your staging sites"
+msgstr ""
+
+#: admin/views/staging.php:120
+msgid "No staging sites yet"
+msgstr ""
+
+#: admin/views/staging.php:121
+msgid "Create one above to safely try out changes before they go live."
+msgstr ""
+
+#: admin/views/staging.php:136
+msgid "Created"
+msgstr ""
+
+#: admin/views/staging.php:137
+msgid "Table prefix"
+msgstr ""
+
+#: admin/views/staging.php:138
+msgid "Last pushed"
+msgstr ""
+
+#: admin/views/staging.php:142
+msgid "Open"
+msgstr ""
+
+#: admin/views/staging.php:143
+msgid "WP Admin"
+msgstr ""
+
+#: admin/views/staging.php:144
+msgid "Push to live"
+msgstr ""
+
+#: admin/views/staging.php:158
+#: includes/class-asb-job.php:129
+msgid "Push staging to live"
+msgstr ""
+
+#: admin/views/staging.php:173
+msgid "Choose database tables"
+msgstr ""
+
+#: admin/views/staging.php:175
+msgid "Untick tables whose live data must not be replaced — for example orders, form entries or comments that arrived on the live site after the staging copy was made."
+msgstr ""
+
+#: admin/views/staging.php:176
+msgid "Select all"
+msgstr ""
+
+#: admin/views/staging.php:176
+msgid "Select none"
+msgstr ""
+
+#: admin/views/staging.php:184
+msgid "Back up the live site first (recommended)"
+msgstr ""
+
+#: admin/views/staging.php:185
+msgid "Lets you undo the push from the Backups tab."
+msgstr ""
+
+#: admin/views/staging.php:188
+msgid "Pushing replaces the selected parts of the live site with the staging version. Plugins or themes you deleted on staging are removed from live too."
+msgstr ""
+
+#: admin/views/staging.php:191
+msgid "Push to live now"
+msgstr ""
+
+#: admin/views/storage.php:14
+msgid "Storage settings saved."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/storage.php:17
+#, php-format
+msgid "%s connected. Switch on \"Use\" and save to send backups there."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/storage.php:20
+#, php-format
+msgid "Could not connect: %s"
+msgstr ""
+
+#: admin/views/storage.php:34
+msgid "Remote storage"
+msgstr ""
+
+#: admin/views/storage.php:35
+msgid "Keep copies of your backups off this server, so you can recover even if the hosting account is lost."
+msgstr ""
+
+#: admin/views/storage.php:42
+msgid "Keep a local copy after uploading"
+msgstr ""
+
+#: admin/views/storage.php:43
+msgid "Turn off to save disk space on this server — backups will then live only in remote storage."
+msgstr ""
+
+#: admin/views/storage.php:65
+msgid "Use"
+msgstr ""
+
+#: admin/views/storage.php:85
+msgid "Saved — leave empty to keep, type - to remove"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/storage.php:102
+#, php-format
+msgid "How to set up %s (one time, about 5 minutes)"
+msgstr ""
+
+#: admin/views/storage.php:110
+msgid "Redirect URI to copy into the app settings"
+msgstr ""
+
+#: admin/views/storage.php:116
+msgid "Open the developer console →"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/storage.php:122
+#, php-format
+msgid "Connected as %s"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/storage.php:122
+msgid "Connected"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/storage.php:123
+msgid "Disconnect"
+msgstr ""
+
+#: admin/views/storage.php:126
+msgid "Not connected yet."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: admin/views/storage.php:127
+#, php-format
+msgid "Connect %s"
+msgstr ""
+
+#: admin/views/storage.php:130
+msgid "Enter the client ID and secret, click \"Save storage settings\", then Connect."
+msgstr ""
+
+#: admin/views/storage.php:135
+msgid "Test connection"
+msgstr ""
+
+#: admin/views/storage.php:137
+msgid "Browse backups"
+msgstr ""
+
+#: admin/views/storage.php:147
+msgid "Tips"
+msgstr ""
+
+#: admin/views/storage.php:149
+msgid "You can switch on several destinations at once — every backup is uploaded to each of them."
+msgstr ""
+
+#: admin/views/storage.php:150
+msgid "Many other clouds work through the S3-compatible option: Wasabi, Backblaze B2, Cloudflare R2, DigitalOcean Spaces, Google Cloud Storage (interoperability keys) and MinIO."
+msgstr ""
+
+#: admin/views/storage.php:151
+msgid "Moving to a new host? Install this plugin there, connect the same storage, then use \"Browse backups\" to download and restore."
+msgstr ""
+
+#: admin/views/storage.php:156
+msgid "Save storage settings"
+msgstr ""
+
+#: admin/views/tools.php:17
+msgid "Search & replace in database"
+msgstr ""
+
+#: admin/views/tools.php:18
+msgid "Change a domain, fix http → https or update any text everywhere in the database. Serialized data (widgets, page builders, settings) is updated safely."
+msgstr ""
+
+#: admin/views/tools.php:23
+msgid "Search for"
+msgstr ""
+
+#: admin/views/tools.php:27
+msgid "Replace with"
+msgstr ""
+
+#: admin/views/tools.php:34
+msgid "Dry run"
+msgstr ""
+
+#: admin/views/tools.php:35
+msgid "Only count the rows that would change — nothing is modified."
+msgstr ""
+
+#: admin/views/tools.php:38
+msgid "Run"
+msgstr ""
+
+#: admin/views/tools.php:45
+msgid "Export / import settings"
+msgstr ""
+
+#: admin/views/tools.php:46
+msgid "Copy your schedule, retention, exclusions and storage settings to another site."
+msgstr ""
+
+#: admin/views/tools.php:50
+msgid "Export settings"
+msgstr ""
+
+#: admin/views/tools.php:51
+msgid "Include passwords & storage keys"
+msgstr ""
+
+#: admin/views/tools.php:54
+msgid "Import from file"
+msgstr ""
+
+#: admin/views/tools.php:63
+msgid "Activity log"
+msgstr ""
+
+#: admin/views/tools.php:64
+msgid "The last 50 backups, restores and other tasks, with full logs."
+msgstr ""
+
+#: admin/views/tools.php:68
+msgid "No activity yet."
+msgstr ""
+
+#: admin/views/tools.php:74
+msgid "Task"
+msgstr ""
+
+#: admin/views/tools.php:75
+msgid "Result"
+msgstr ""
+
+#: admin/views/tools.php:76
+msgid "When"
+msgstr ""
+
+#: admin/views/tools.php:77
+msgid "Duration"
+msgstr ""
+
+#: admin/views/tools.php:95
+msgid "Log"
+msgstr ""
+
+#: admin/views/tools.php:106
+msgid "System information"
+msgstr ""
+
+#: includes/class-asb-admin.php:59
+#: includes/class-asb-admin.php:101
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-asb-admin.php:60
+msgid "Backups"
+msgstr ""
+
+#: includes/class-asb-admin.php:61
+msgid "Staging"
+msgstr ""
+
+#: includes/class-asb-admin.php:62
+msgid "Storage"
+msgstr ""
+
+#: includes/class-asb-admin.php:63
+msgid "Tools"
+msgstr ""
+
+#: includes/class-asb-admin.php:64
+msgid "Settings"
+msgstr ""
+
+#: includes/class-asb-admin.php:134
+msgid "Creating backup"
+msgstr ""
+
+#: includes/class-asb-admin.php:135
+msgid "Restoring backup"
+msgstr ""
+
+#: includes/class-asb-admin.php:136
+msgid "Creating staging site"
+msgstr ""
+
+#: includes/class-asb-admin.php:137
+msgid "Deleting staging site"
+msgstr ""
+
+#: includes/class-asb-admin.php:138
+msgid "This will overwrite your current files and database with the contents of this backup. Everything changed since the backup was made will be lost. Continue?"
+msgstr ""
+
+#: includes/class-asb-admin.php:139
+msgid "Delete this backup permanently? This cannot be undone."
+msgstr ""
+
+#: includes/class-asb-admin.php:140
+msgid "Delete this staging site, including its files and database tables? This cannot be undone."
+msgstr ""
+
+#: includes/class-asb-admin.php:141
+msgid "Upload complete. Restore this backup now?"
+msgstr ""
+
+#: includes/class-asb-admin.php:142
+msgid "A task is still running. Leaving this page will pause it."
+msgstr ""
+
+#: includes/class-asb-admin.php:143
+#: includes/class-asb-backup.php:22
+#: includes/class-asb-tools.php:17
+msgid "Uploading to remote storage"
+msgstr ""
+
+#: includes/class-asb-admin.php:144
+msgid "Downloading from remote storage"
+msgstr ""
+
+#: includes/class-asb-admin.php:145
+#: includes/class-asb-job.php:132
+msgid "Search & replace"
+msgstr ""
+
+#: includes/class-asb-admin.php:146
+msgid "Pushing staging to live"
+msgstr ""
+
+#: includes/class-asb-admin.php:147
+msgid "The selected parts of your LIVE site will be replaced with the staging version. Continue?"
+msgstr ""
+
+#: includes/class-asb-admin.php:148
+msgid "This will permanently change matching text in your database. Make a backup first. Continue?"
+msgstr ""
+
+#: includes/class-asb-admin.php:166
+#: includes/class-asb-ajax.php:28
+#: includes/class-asb-ajax.php:267
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-asb-admin.php:311
+msgid "STAGING SITE"
+msgstr ""
+
+#. translators: %s: human time difference
+#: includes/class-asb-admin.php:339
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-ajax.php:58
+#, php-format
+msgid "Another task is still running (%s). Please wait for it to finish or cancel it."
+msgstr ""
+
+#: includes/class-asb-ajax.php:71
+msgid "Select at least one thing to back up."
+msgstr ""
+
+#: includes/class-asb-ajax.php:75
+#: includes/class-asb-backup.php:49
+msgid "Encryption needs the PHP OpenSSL extension, which is not available."
+msgstr ""
+
+#: includes/class-asb-ajax.php:96
+#: includes/class-asb-ajax.php:148
+#: includes/class-asb-ajax.php:458
+msgid "Backup file not found."
+msgstr ""
+
+#: includes/class-asb-ajax.php:103
+#: includes/class-asb-restore.php:45
+msgid "Wrong password for this encrypted backup."
+msgstr ""
+
+#: includes/class-asb-ajax.php:123
+msgid "Backup not found."
+msgstr ""
+
+#: includes/class-asb-ajax.php:134
+msgid "Log not found. Logs are kept for the 50 most recent tasks."
+msgstr ""
+
+#: includes/class-asb-ajax.php:151
+msgid "No remote storage is set up yet. Configure one on the Storage tab."
+msgstr ""
+
+#: includes/class-asb-ajax.php:162
+msgid "Invalid request."
+msgstr ""
+
+#: includes/class-asb-ajax.php:174
+msgid "That storage is not configured."
+msgstr ""
+
+#: includes/class-asb-ajax.php:203
+#: includes/class-asb-ajax.php:217
+#: includes/storage/class-asb-storage-oauth.php:282
+msgid "Unknown storage."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-ajax.php:206
+#, php-format
+msgid "%s disconnected."
+msgstr ""
+
+#: includes/class-asb-ajax.php:227
+msgid "Please fill in all required fields."
+msgstr ""
+
+#: includes/class-asb-ajax.php:234
+msgid "Connection successful — a test file was written and deleted."
+msgstr ""
+
+#: includes/class-asb-ajax.php:245
+msgid "The search text must be at least 3 characters."
+msgstr ""
+
+#: includes/class-asb-ajax.php:248
+msgid "The search and replacement text can be at most 1000 characters each."
+msgstr ""
+
+#: includes/class-asb-ajax.php:251
+msgid "The replacement text is the same as the search text."
+msgstr ""
+
+#: includes/class-asb-ajax.php:285
+msgid "This is not a settings file exported by this plugin."
+msgstr ""
+
+#: includes/class-asb-ajax.php:290
+msgid "Settings imported."
+msgstr ""
+
+#: includes/class-asb-ajax.php:297
+msgid "Staging sites cannot be created from inside a staging site."
+msgstr ""
+
+#: includes/class-asb-ajax.php:300
+msgid "Staging is not available for multisite networks."
+msgstr ""
+
+#: includes/class-asb-ajax.php:316
+msgid "Staging site not found."
+msgstr ""
+
+#: includes/class-asb-ajax.php:328
+msgid "Open the live site's dashboard to push changes."
+msgstr ""
+
+#: includes/class-asb-ajax.php:333
+msgid "Staging site not found or not ready."
+msgstr ""
+
+#: includes/class-asb-ajax.php:337
+msgid "Choose at least one thing to push."
+msgstr ""
+
+#: includes/class-asb-ajax.php:343
+msgid "Choose at least one database table, or untick Database."
+msgstr ""
+
+#: includes/class-asb-ajax.php:362
+msgid "Could not delete the backup."
+msgstr ""
+
+#: includes/class-asb-ajax.php:388
+msgid "Unknown or expired task."
+msgstr ""
+
+#: includes/class-asb-ajax.php:408
+msgid "Upload failed. The file chunk did not arrive."
+msgstr ""
+
+#: includes/class-asb-ajax.php:424
+msgid "This is not a valid .asb backup file, or it is incomplete."
+msgstr ""
+
+#: includes/class-asb-ajax.php:454
+msgid "You are not allowed to download this file."
+msgstr ""
+
+#: includes/class-asb-archive.php:37
+#: includes/class-asb-archive.php:42
+msgid "The backup archive is corrupted or incomplete."
+msgstr ""
+
+#: includes/class-asb-backup.php:17
+msgid "Preparing backup"
+msgstr ""
+
+#: includes/class-asb-backup.php:18
+msgid "Exporting database"
+msgstr ""
+
+#: includes/class-asb-backup.php:19
+#: includes/class-asb-staging.php:59
+msgid "Scanning files"
+msgstr ""
+
+#: includes/class-asb-backup.php:20
+msgid "Packing files into archive"
+msgstr ""
+
+#: includes/class-asb-backup.php:21
+msgid "Finalizing backup"
+msgstr ""
+
+#: includes/class-asb-backup.php:23
+msgid "Applying retention rules"
+msgstr ""
+
+#. translators: 1: Number, 2: Number.
+#: includes/class-asb-backup.php:97
+#, php-format
+msgid "Exporting database — table %1$d of %2$d"
+msgstr ""
+
+#: includes/class-asb-backup.php:101
+msgid "No database tables were found to back up."
+msgstr ""
+
+#: includes/class-asb-backup.php:192
+msgid "Could not write the backup archive. Check free disk space and permissions."
+msgstr ""
+
+#. translators: 1: Value shown to the user (name, URL, size, date or message), 2: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-backup.php:263
+#, php-format
+msgid "Packing files — %1$s of %2$s"
+msgstr ""
+
+#: includes/class-asb-backup.php:301
+msgid "Could not finalize the backup file."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-backup.php:346
+#, php-format
+msgid "Backup created successfully (%s)."
+msgstr ""
+
+#: includes/class-asb-backup.php:350
+msgid "Some remote uploads failed — see the log."
+msgstr ""
+
+#: includes/class-asb-backup.php:352
+msgid "Uploaded to remote storage."
+msgstr ""
+
+#: includes/class-asb-crypto.php:68
+msgid "Encryption failed (OpenSSL error)."
+msgstr ""
+
+#: includes/class-asb-database.php:131
+msgid "Could not write the database dump file."
+msgstr ""
+
+#: includes/class-asb-database.php:226
+msgid "Could not read the database dump."
+msgstr ""
+
+#: includes/class-asb-helpers.php:357
+msgid "Skip post revisions"
+msgstr ""
+
+#: includes/class-asb-helpers.php:358
+msgid "Skip spam & trashed comments"
+msgstr ""
+
+#: includes/class-asb-helpers.php:359
+msgid "Skip inactive plugins"
+msgstr ""
+
+#: includes/class-asb-helpers.php:360
+msgid "Skip inactive themes"
+msgstr ""
+
+#: includes/class-asb-helpers.php:382
+msgid "Database"
+msgstr ""
+
+#: includes/class-asb-helpers.php:383
+msgid "Plugins"
+msgstr ""
+
+#: includes/class-asb-helpers.php:384
+msgid "Themes"
+msgstr ""
+
+#: includes/class-asb-helpers.php:385
+msgid "Media uploads"
+msgstr ""
+
+#: includes/class-asb-helpers.php:386
+msgid "Other wp-content"
+msgstr ""
+
+#: includes/class-asb-job.php:40
+msgid "Starting…"
+msgstr ""
+
+#: includes/class-asb-job.php:127
+msgid "Create staging"
+msgstr ""
+
+#: includes/class-asb-job.php:128
+msgid "Delete staging"
+msgstr ""
+
+#: includes/class-asb-job.php:130
+msgid "Upload to cloud"
+msgstr ""
+
+#: includes/class-asb-job.php:131
+msgid "Download from cloud"
+msgstr ""
+
+#: includes/class-asb-process.php:121
+msgid "Cancelled."
+msgstr ""
+
+#: includes/class-asb-restore.php:18
+msgid "Checking backup archive"
+msgstr ""
+
+#: includes/class-asb-restore.php:19
+msgid "Restoring files"
+msgstr ""
+
+#: includes/class-asb-restore.php:20
+msgid "Importing database"
+msgstr ""
+
+#: includes/class-asb-restore.php:21
+msgid "Updating URLs and paths"
+msgstr ""
+
+#: includes/class-asb-restore.php:22
+msgid "Activating restored database"
+msgstr ""
+
+#: includes/class-asb-restore.php:36
+msgid "This file is not a valid backup archive."
+msgstr ""
+
+#: includes/class-asb-restore.php:40
+msgid "The backup archive is incomplete (manifest missing)."
+msgstr ""
+
+#: includes/class-asb-restore.php:55
+msgid "Nothing selected to restore."
+msgstr ""
+
+#: includes/class-asb-restore.php:72
+msgid "This backup's database is empty or incomplete, so nothing was restored. Your site was not changed."
+msgstr ""
+
+#: includes/class-asb-restore.php:165
+msgid "The backup archive ended unexpectedly."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-restore.php:187
+#, php-format
+msgid "Restoring files — %s done"
+msgstr ""
+
+#: includes/class-asb-restore.php:240
+msgid "The database import did not produce an options table; the live database was left untouched."
+msgstr ""
+
+#: includes/class-asb-restore.php:262
+msgid "Restore completed successfully. You may need to log in again."
+msgstr ""
+
+#. translators: 1: Value shown to the user (name, URL, size, date or message), 2: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-scan.php:76
+#, php-format
+msgid "Low disk space: a full backup needs about %1$s but only %2$s is free. Exclude media or use remote storage with \"keep local copy\" off."
+msgstr ""
+
+#. translators: %d: Number.
+#: includes/class-asb-scan.php:79
+#, php-format
+msgid "%d file is larger than 100 MB. Consider excluding it in Settings → Exclusions."
+msgid_plural "%d files are larger than 100 MB. Consider excluding them in Settings → Exclusions."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number.
+#: includes/class-asb-scan.php:82
+#, php-format
+msgid "%d file cannot be read and will be skipped."
+msgid_plural "%d files cannot be read and will be skipped."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-asb-scan.php:85
+msgid "PHP memory limit is below 128 MB; very large database rows may fail."
+msgstr ""
+
+#: includes/class-asb-scan.php:88
+msgid "OpenSSL is not available, so backups cannot be encrypted."
+msgstr ""
+
+#: includes/class-asb-scan.php:91
+msgid "The site is very large; the scan stopped after 25 seconds, so the numbers are partial."
+msgstr ""
+
+#: includes/class-asb-scan.php:95
+msgid "tables"
+msgstr ""
+
+#: includes/class-asb-scan.php:97
+msgid "files"
+msgstr ""
+
+#: includes/class-asb-scan.php:102
+msgid "rows"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:38
+#: includes/class-asb-scheduler.php:54
+msgid "Every 2 hours"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:39
+#: includes/class-asb-scheduler.php:55
+msgid "Every 4 hours"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:40
+#: includes/class-asb-scheduler.php:56
+msgid "Every 8 hours"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:41
+msgid "Once weekly"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:42
+#: includes/class-asb-scheduler.php:60
+msgid "Every 2 weeks"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:43
+msgid "Once monthly"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:53
+msgid "Off (manual only)"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:57
+msgid "Every 12 hours"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:58
+msgid "Daily"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:59
+msgid "Weekly"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:61
+msgid "Monthly"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:104
+msgid "Scheduled backup"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-scheduler.php:201
+#, php-format
+msgid "Before updating %s"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:225
+msgid "Backup completed"
+msgstr ""
+
+#: includes/class-asb-scheduler.php:225
+msgid "Backup FAILED"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-scheduler.php:232
+#, php-format
+msgid "Site: %s"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-scheduler.php:233
+#, php-format
+msgid "Started: %s"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-scheduler.php:234
+#, php-format
+msgid "Finished: %s"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:26
+msgid "Checking staging site"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:27
+msgid "Backing up the live site first"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:28
+msgid "Comparing files"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:29
+msgid "Copying files to live"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:30
+msgid "Copying staging database"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:31
+msgid "Changing staging links to live links"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:32
+msgid "Keeping live-only settings"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:33
+msgid "Switching live database"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:64
+msgid "The staging site is missing or not ready."
+msgstr ""
+
+#: includes/class-asb-staging-push.php:67
+msgid "Unexpected staging table prefix; push cancelled."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-staging-push.php:73
+#, php-format
+msgid "These staging tables no longer exist: %s"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-staging-push.php:98
+#, php-format
+msgid "Before pushing staging \"%s\" to live"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:114
+msgid "The safety backup could not be found."
+msgstr ""
+
+#. translators: %d: Number.
+#: includes/class-asb-staging-push.php:117
+#, php-format
+msgid "Backing up live site — %d%%"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-staging-push.php:121
+#, php-format
+msgid "Safety backup failed, nothing was pushed: %s"
+msgstr ""
+
+#. translators: 1: Value shown to the user (name, URL, size, date or message), 2: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-staging-push.php:257
+#, php-format
+msgid "Copying files to live — %1$s of %2$s"
+msgstr ""
+
+#. translators: 1: Number, 2: Number.
+#: includes/class-asb-staging-push.php:284
+#, php-format
+msgid "Copying staging database — table %1$d of %2$d"
+msgstr ""
+
+#: includes/class-asb-staging-push.php:348
+msgid "The staging options table was not copied; the live database was left untouched."
+msgstr ""
+
+#: includes/class-asb-staging-push.php:367
+msgid "Staging changes are now live."
+msgstr ""
+
+#: includes/class-asb-staging-push.php:369
+msgid "If anything looks wrong, restore the \"Before pushing staging\" backup on the Backups tab."
+msgstr ""
+
+#: includes/class-asb-staging.php:24
+msgid "Please enter a name for the staging site."
+msgstr ""
+
+#: includes/class-asb-staging.php:27
+msgid "That name is reserved by WordPress. Please choose another."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-staging.php:32
+#, php-format
+msgid "A folder named \"%s\" already exists. Please choose another name."
+msgstr ""
+
+#: includes/class-asb-staging.php:35
+msgid "The WordPress folder is not writable, so a staging copy cannot be created."
+msgstr ""
+
+#: includes/class-asb-staging.php:58
+msgid "Preparing staging site"
+msgstr ""
+
+#: includes/class-asb-staging.php:60
+msgid "Copying files"
+msgstr ""
+
+#: includes/class-asb-staging.php:61
+msgid "Cloning database"
+msgstr ""
+
+#: includes/class-asb-staging.php:62
+msgid "Updating URLs for the staging site"
+msgstr ""
+
+#: includes/class-asb-staging.php:63
+msgid "Configuring staging site"
+msgstr ""
+
+#. translators: 1: Value shown to the user (name, URL, size, date or message), 2: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-staging.php:209
+#, php-format
+msgid "Copying files — %1$s of %2$s"
+msgstr ""
+
+#. translators: 1: Number, 2: Number.
+#: includes/class-asb-staging.php:223
+#, php-format
+msgid "Cloning database — table %1$d of %2$d"
+msgstr ""
+
+#: includes/class-asb-staging.php:296
+msgid "Could not find wp-config.php."
+msgstr ""
+
+#: includes/class-asb-staging.php:301
+msgid "Could not find $table_prefix in wp-config.php."
+msgstr ""
+
+#: includes/class-asb-staging.php:326
+msgid "Could not write wp-config.php for the staging site."
+msgstr ""
+
+#: includes/class-asb-staging.php:357
+msgid "Staging site is ready! Log in with your usual username and password."
+msgstr ""
+
+#: includes/class-asb-staging.php:374
+msgid "Removing staging database tables"
+msgstr ""
+
+#: includes/class-asb-staging.php:375
+msgid "Deleting staging files"
+msgstr ""
+
+#: includes/class-asb-staging.php:395
+msgid "Refusing to delete a folder outside the WordPress root."
+msgstr ""
+
+#: includes/class-asb-staging.php:398
+msgid "Deleting staging files…"
+msgstr ""
+
+#: includes/class-asb-staging.php:406
+msgid "Staging site deleted."
+msgstr ""
+
+#: includes/class-asb-tools.php:32
+msgid "The upload did not finish for every destination — see the log."
+msgstr ""
+
+#: includes/class-asb-tools.php:34
+msgid "Backup uploaded to remote storage."
+msgstr ""
+
+#: includes/class-asb-tools.php:45
+msgid "Downloading backup from remote storage"
+msgstr ""
+
+#: includes/class-asb-tools.php:46
+msgid "Checking downloaded backup"
+msgstr ""
+
+#: includes/class-asb-tools.php:57
+msgid "Not a valid backup file name (it must end in .asb)."
+msgstr ""
+
+#: includes/class-asb-tools.php:70
+msgid "That remote storage is not configured."
+msgstr ""
+
+#. translators: 1: Value shown to the user (name, URL, size, date or message), 2: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-tools.php:78
+#, php-format
+msgid "Downloading — %1$s of %2$s"
+msgstr ""
+
+#: includes/class-asb-tools.php:87
+msgid "The downloaded file is not a complete backup archive."
+msgstr ""
+
+#: includes/class-asb-tools.php:101
+msgid "Backup downloaded. You can now restore it."
+msgstr ""
+
+#: includes/class-asb-tools.php:120
+msgid "Searching database"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-tools.php:146
+#, php-format
+msgid "Dry run: %s row would be changed."
+msgid_plural "Dry run: %s rows would be changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/class-asb-tools.php:148
+#, php-format
+msgid "%s row updated."
+msgid_plural "%s rows updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/storage/class-asb-storage-dropbox.php:21
+msgid "Dropbox"
+msgstr ""
+
+#: includes/storage/class-asb-storage-dropbox.php:29
+msgid "Store backups in your Dropbox account."
+msgstr ""
+
+#: includes/storage/class-asb-storage-dropbox.php:54
+msgid "In the Dropbox App Console click \"Create app\" → Scoped access → App folder (recommended)."
+msgstr ""
+
+#: includes/storage/class-asb-storage-dropbox.php:55
+msgid "On the Permissions tab tick files.content.write, files.content.read, files.metadata.read and account_info.read, then Submit."
+msgstr ""
+
+#: includes/storage/class-asb-storage-dropbox.php:56
+msgid "On the Settings tab add the redirect URI below."
+msgstr ""
+
+#: includes/storage/class-asb-storage-dropbox.php:57
+msgid "Paste the App key and App secret here, save, then click Connect."
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:18
+msgid "FTP / FTPS"
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:26
+msgid "Send backups to any FTP server, for example another hosting account or a NAS."
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:31
+msgid "Host"
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:32
+msgid "Port"
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:33
+msgid "Username"
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:34
+msgid "Password"
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:35
+#: includes/storage/class-asb-storage-oauth.php:49
+msgid "Folder"
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:36
+msgid "Use explicit FTPS (FTP over TLS)"
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:37
+msgid "Use active mode (default is passive)"
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:42
+msgid "The PHP FTP extension is not enabled on this server."
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:50
+msgid "FTPS is not supported by this server's PHP."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/storage/class-asb-storage-ftp.php:57
+#, php-format
+msgid "Could not connect to %s."
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:61
+msgid "FTP login failed. Check the username and password."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/storage/class-asb-storage-ftp.php:69
+#, php-format
+msgid "Could not open or create the folder \"%s\"."
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:99
+msgid "The FTP server rejected the upload."
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:110
+msgid "The backup was not found on the FTP server."
+msgstr ""
+
+#: includes/storage/class-asb-storage-ftp.php:125
+msgid "The FTP download failed."
+msgstr ""
+
+#: includes/storage/class-asb-storage-gdrive.php:22
+msgid "Google Drive"
+msgstr ""
+
+#: includes/storage/class-asb-storage-gdrive.php:30
+msgid "Store backups in your Google Drive (15 GB free with every Google account)."
+msgstr ""
+
+#: includes/storage/class-asb-storage-gdrive.php:56
+msgid "In Google Cloud Console create a project and enable the \"Google Drive API\"."
+msgstr ""
+
+#: includes/storage/class-asb-storage-gdrive.php:57
+msgid "Configure the OAuth consent screen (External, add yourself as a test user or publish it)."
+msgstr ""
+
+#: includes/storage/class-asb-storage-gdrive.php:58
+msgid "Create credentials → OAuth client ID → Web application, and add the redirect URI below."
+msgstr ""
+
+#: includes/storage/class-asb-storage-gdrive.php:59
+msgid "Paste the client ID and secret here, save, then click Connect."
+msgstr ""
+
+#: includes/storage/class-asb-storage-gdrive.php:117
+msgid "Google Drive did not start the upload."
+msgstr ""
+
+#: includes/storage/class-asb-storage-gdrive.php:141
+msgid "The backup was not found in Google Drive."
+msgstr ""
+
+#: includes/storage/class-asb-storage-oauth.php:47
+msgid "Client ID / App key"
+msgstr ""
+
+#: includes/storage/class-asb-storage-oauth.php:48
+msgid "Client secret / App secret"
+msgstr ""
+
+#. translators: 1: Value shown to the user (name, URL, size, date or message), 2: Value shown to the user (name, URL, size, date or message).
+#: includes/storage/class-asb-storage-oauth.php:164
+#, php-format
+msgid "%1$s sign-in failed: %2$s"
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/storage/class-asb-storage-oauth.php:183
+#, php-format
+msgid "%s did not return a refresh token. Remove the app's access in your account settings and connect again."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/storage/class-asb-storage-oauth.php:198
+#, php-format
+msgid "%s is not connected. Open the Storage tab and click Connect."
+msgstr ""
+
+#. translators: %s: Value shown to the user (name, URL, size, date or message).
+#: includes/storage/class-asb-storage-oauth.php:238
+#, php-format
+msgid "%s rejected the sign-in. Please connect again on the Storage tab."
+msgstr ""
+
+#: includes/storage/class-asb-storage-oauth.php:274
+msgid "The sign-in link expired or was not valid. Please try Connect again."
+msgstr ""
+
+#: includes/storage/class-asb-storage-oauth.php:276
+msgid "Only administrators can connect storage."
+msgstr ""
+
+#: includes/storage/class-asb-storage-onedrive.php:21
+msgid "Microsoft OneDrive"
+msgstr ""
+
+#: includes/storage/class-asb-storage-onedrive.php:29
+msgid "Store backups in OneDrive (personal or Microsoft 365)."
+msgstr ""
+
+#: includes/storage/class-asb-storage-onedrive.php:58
+msgid "In Azure Portal → App registrations click \"New registration\". Supported accounts: \"Any organizational directory and personal Microsoft accounts\"."
+msgstr ""
+
+#: includes/storage/class-asb-storage-onedrive.php:59
+msgid "Redirect URI: platform \"Web\", paste the redirect URI below."
+msgstr ""
+
+#: includes/storage/class-asb-storage-onedrive.php:60
+msgid "Certificates & secrets → New client secret; copy its Value (not the ID)."
+msgstr ""
+
+#: includes/storage/class-asb-storage-onedrive.php:61
+msgid "Paste the Application (client) ID and secret value here, save, then click Connect."
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:20
+msgid "Amazon S3 / S3-compatible"
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:28
+msgid "Works with Amazon S3, Wasabi, Backblaze B2, Cloudflare R2, DigitalOcean Spaces, MinIO and any other S3-compatible service."
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:33
+msgid "Access key ID"
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:34
+msgid "Secret access key"
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:35
+msgid "Bucket"
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:36
+msgid "Region"
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:37
+msgid "Endpoint (leave empty for Amazon)"
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:38
+msgid "Folder in bucket"
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:39
+msgid "Use path-style URLs (needed by MinIO and some providers)"
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:44
+msgid "PHP hash extension is missing."
+msgstr ""
+
+#: includes/storage/class-asb-storage-s3.php:201
+msgid "The storage returned an unreadable file listing."
+msgstr ""
